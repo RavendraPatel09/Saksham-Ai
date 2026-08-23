@@ -47,7 +47,7 @@ export const AccessibilityWizard = () => {
       >
         <div className="bg-primary/5 border-b p-8 text-center">
           <h1 id="wizard-title" className="text-3xl font-extrabold text-foreground mb-4">
-            How can Saksham AI assist you?
+            How can Saksham Sathi assist you?
           </h1>
           <p className="text-lg text-muted-foreground max-w-xl mx-auto">
             Select the options that apply to you. We'll automatically adjust the interface to provide the best possible experience.

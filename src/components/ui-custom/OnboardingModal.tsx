@@ -51,7 +51,7 @@ export const OnboardingModal = () => {
             <div className="absolute bottom-0 left-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-[60px] pointer-events-none" />
             
             <div className="relative z-10 text-center mb-8">
-              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-2">Welcome to Saksham AI</h2>
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-2">Welcome to Saksham Sathi</h2>
               <p className="text-muted-foreground">To personalize your experience, please select how you plan to use the platform.</p>
             </div>
 

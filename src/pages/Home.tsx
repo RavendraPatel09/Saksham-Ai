@@ -8,6 +8,7 @@ import { useAccessibility } from '@/context/AccessibilityContext';
 import { useAppContext } from '@/context/AppContext';
 import { Dashboard } from './Dashboard';
 import { useLanguage } from '@/i18n/LanguageContext';
+import { Logo } from '@/components/ui-custom/Logo';
 
 export const Home = () => {
   const { prefs } = useAccessibility();
@@ -303,10 +304,10 @@ export const Home = () => {
       {/* FOOTER */}
       <footer className="border-t border-border bg-background py-16">
         <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
-          <div className="md:col-span-2">
-            <h2 className="font-heading text-2xl font-bold tracking-tight text-primary mb-4">Saksham AI</h2>
+          <div className="md:col-span-2 space-y-4">
+            <Logo size="lg" />
             <p className="text-sm text-muted-foreground max-w-sm leading-relaxed">
-              Empowering every individual to achieve their full potential through accessible AI and inclusive opportunities.
+              Empowering every individual to achieve their full potential through accessible AI, inclusive opportunities, and dedicated support.
             </p>
           </div>
           <div>
@@ -329,7 +330,7 @@ export const Home = () => {
           </div>
         </div>
         <div className="container mx-auto px-4 mt-16 pt-8 border-t border-border text-center text-xs text-muted-foreground">
-          &copy; {new Date().getFullYear()} Saksham AI. All rights reserved.
+          &copy; {new Date().getFullYear()} Saksham Sathi. All rights reserved.
         </div>
       </footer>
     </div>

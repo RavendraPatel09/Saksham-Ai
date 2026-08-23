@@ -47,8 +47,8 @@ export const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-8">
-        <Link to="/" aria-label="Saksham AI Home" className="shrink-0 flex items-center">
-          <Logo />
+        <Link to="/" aria-label="Saksham Sathi Home" className="shrink-0 flex items-center">
+          <Logo size="md" />
         </Link>
         
         <div className="hidden md:flex flex-1 items-center justify-center gap-2 lg:gap-6">
