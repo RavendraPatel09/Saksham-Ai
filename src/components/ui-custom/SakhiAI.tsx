@@ -97,7 +97,7 @@ export const SakhiAI = () => {
                   initial={{ opacity: 0, y: 10, scale: 0.9 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, y: 10, scale: 0.9 }}
-                  className="mb-4 bg-white dark:bg-slate-900 border shadow-2xl rounded-2xl p-2 flex flex-col gap-1 w-48"
+                  className="mb-4 bg-popover text-popover-foreground border shadow-2xl rounded-2xl p-2 flex flex-col gap-1 w-48"
                 >
                   {workspaceMode === 'employer' ? (
                     <>
@@ -191,7 +191,7 @@ export const SakhiAI = () => {
                     <div className={`shrink-0 h-8 w-8 rounded-full flex items-center justify-center mt-1 ${msg.sender === 'user' ? 'bg-indigo-100 text-indigo-700' : 'bg-primary/10 text-primary'}`}>
                       {msg.sender === 'user' ? <User className="h-4 w-4" /> : <Bot className="h-4 w-4" />}
                     </div>
-                    <div className={`p-3 rounded-2xl text-sm ${msg.sender === 'user' ? 'bg-primary text-primary-foreground rounded-tr-sm' : 'bg-white dark:bg-slate-800 border shadow-sm rounded-tl-sm'}`}>
+                    <div className={`p-3 rounded-2xl text-sm ${msg.sender === 'user' ? 'bg-primary text-primary-foreground rounded-tr-sm' : 'bg-card text-card-foreground border shadow-sm rounded-tl-sm'}`}>
                       {msg.text}
                     </div>
                   </div>
@@ -202,7 +202,7 @@ export const SakhiAI = () => {
                     <div className="shrink-0 h-8 w-8 rounded-full flex items-center justify-center mt-1 bg-primary/10 text-primary">
                       <Bot className="h-4 w-4" />
                     </div>
-                    <div className="p-4 rounded-2xl bg-white dark:bg-slate-800 border shadow-sm rounded-tl-sm flex gap-1 items-center">
+                    <div className="p-4 rounded-2xl bg-card text-card-foreground border shadow-sm rounded-tl-sm flex gap-1 items-center">
                       <motion.div className="h-1.5 w-1.5 bg-primary/60 rounded-full" animate={{ y: [0, -3, 0] }} transition={{ duration: 0.6, repeat: Infinity, delay: 0 }} />
                       <motion.div className="h-1.5 w-1.5 bg-primary/60 rounded-full" animate={{ y: [0, -3, 0] }} transition={{ duration: 0.6, repeat: Infinity, delay: 0.2 }} />
                       <motion.div className="h-1.5 w-1.5 bg-primary/60 rounded-full" animate={{ y: [0, -3, 0] }} transition={{ duration: 0.6, repeat: Infinity, delay: 0.4 }} />
@@ -217,7 +217,7 @@ export const SakhiAI = () => {
                   <button 
                     key={sug} 
                     onClick={() => handleSend(sug)}
-                    className="text-xs bg-white dark:bg-slate-800 border hover:border-primary text-muted-foreground hover:text-primary transition-colors px-3 py-1.5 rounded-full whitespace-nowrap shadow-sm"
+                    className="text-xs bg-card hover:bg-muted text-muted-foreground hover:text-foreground border hover:border-primary transition-colors px-3 py-1.5 rounded-full whitespace-nowrap shadow-sm"
                   >
                     {sug}
                   </button>

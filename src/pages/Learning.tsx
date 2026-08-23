@@ -147,7 +147,7 @@ export const Learning = () => {
             </div>
             
             <div className="grid grid-cols-2 gap-4">
-              <Card className="bg-white/60 dark:bg-slate-900/60 backdrop-blur-md border-emerald-500/20 shadow-lg">
+              <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-md border-emerald-500/20 shadow-lg">
                 <CardContent className="p-6">
                   <div className="flex justify-between items-start mb-2">
                     <div className="p-2 bg-emerald-500/10 rounded-lg"><Target className="w-5 h-5 text-emerald-500" /></div>
@@ -158,7 +158,7 @@ export const Learning = () => {
                 </CardContent>
               </Card>
               
-              <Card className="bg-white/60 dark:bg-slate-900/60 backdrop-blur-md border-teal-500/20 shadow-lg">
+              <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-md border-teal-500/20 shadow-lg">
                 <CardContent className="p-6">
                   <div className="flex justify-between items-start mb-2">
                     <div className="p-2 bg-teal-500/10 rounded-lg"><Calendar className="w-5 h-5 text-teal-500" /></div>
@@ -254,7 +254,7 @@ export const Learning = () => {
                 <div className="space-y-6 relative before:absolute before:inset-0 before:ml-[15px] before:w-0.5 before:-translate-x-px before:bg-gradient-to-b before:from-emerald-500 before:via-emerald-500/50 before:to-muted md:before:mx-auto md:before:translate-x-0">
                   
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <CheckCircle2 className="w-4 h-4" />
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-emerald-500/5 shadow-sm">
@@ -264,7 +264,7 @@ export const Learning = () => {
                   </div>
 
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-emerald-500 text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <CheckCircle2 className="w-4 h-4" />
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-emerald-500/5 shadow-sm">
@@ -274,7 +274,7 @@ export const Learning = () => {
                   </div>
 
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <span className="w-2 h-2 rounded-full bg-white"></span>
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-background hover:border-emerald-500/50 transition-colors cursor-pointer group-hover:shadow-md">
@@ -284,7 +284,7 @@ export const Learning = () => {
                   </div>
 
                   <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                    <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                       <Lock className="w-3 h-3" />
                     </div>
                     <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border border-dashed bg-muted/20 opacity-70">

@@ -25,7 +25,14 @@ export const AccessibilityProvider: React.FC<{ children: React.ReactNode }> = ({
     
     const root = document.documentElement;
     
-    // Evaluate smart profiles overrides
+    // Evaluate dark mode / visual overrides on root element
+    const isDark = prefs.darkMode || prefs.highContrast || prefs.profile.visual;
+    if (isDark) {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+
     // High contrast
     if (prefs.highContrast || prefs.profile.visual) {
       root.classList.add('high-contrast');

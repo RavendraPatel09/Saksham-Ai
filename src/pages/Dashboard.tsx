@@ -64,7 +64,7 @@ export const Dashboard = () => {
           </div>
           
           <div className="grid grid-cols-2 gap-4">
-            <Card className="bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border-primary/20 shadow-lg">
+            <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-md border-primary/20 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <div className="p-2 bg-primary/10 rounded-lg"><Activity className="w-5 h-5 text-primary" /></div>
@@ -75,7 +75,7 @@ export const Dashboard = () => {
               </CardContent>
             </Card>
             
-            <Card className="bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border-indigo-500/20 shadow-lg">
+            <Card className="bg-card/80 dark:bg-card/80 backdrop-blur-md border-indigo-500/20 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-2">
                   <div className="p-2 bg-indigo-500/10 rounded-lg"><Sparkles className="w-5 h-5 text-indigo-500" /></div>
@@ -185,7 +185,7 @@ export const Dashboard = () => {
             <div className="space-y-6 relative before:absolute before:inset-0 before:ml-[15px] before:w-0.5 before:-translate-x-px before:bg-gradient-to-b before:from-primary before:via-muted before:to-muted md:before:mx-auto md:before:translate-x-0">
               
               <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
-                <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-primary text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-primary text-white shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-primary/5 shadow-sm">
@@ -195,7 +195,7 @@ export const Dashboard = () => {
               </div>
 
               <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                   <span className="w-2 h-2 rounded-full bg-white"></span>
                 </div>
                 <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-background hover:border-primary/50 transition-colors cursor-pointer group-hover:shadow-md">
@@ -205,7 +205,7 @@ export const Dashboard = () => {
               </div>
 
               <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-white dark:border-slate-950 bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
+                <div className="flex items-center justify-center w-8 h-8 rounded-full border-4 border-background bg-muted-foreground/30 text-background shadow-sm md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 shrink-0">
                   <span className="w-2 h-2 rounded-full bg-white"></span>
                 </div>
                 <div className="w-[calc(100%-3rem)] md:w-[calc(50%-2rem)] p-4 rounded-xl border bg-background hover:border-primary/50 transition-colors cursor-pointer group-hover:shadow-md">
