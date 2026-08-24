@@ -50,7 +50,7 @@ Saksham AI is a career platform built for people with disabilities in India — 
 | Testing | Vitest + React Testing Library |
 | Linting | Oxlint |
 
-> **Note:** This is currently a frontend prototype — job listings, mentors, match scores, and "AI" responses are powered by local mock data (`src/data/mockData.ts`) and browser `localStorage`, with no backend or live model calls yet. See [Roadmap](#-roadmap) below.
+> **Note:** This is currently a frontend prototype — job listings, mentors, match scores, and "AI" responses are powered by local mock data (`frontend/src/data/mockData.ts`) and browser `localStorage`, with no backend or live model calls yet. See [Roadmap](#-roadmap) below.
 
 ---
 
@@ -85,14 +85,21 @@ npm run test:watch  # Run tests in watch mode
 ## 📁 Project Structure
 
 ```
-src/
-├── accessibility/     # Core a11y engine: TTS, speech recognition, focus manager, cognitive mode
-├── components/        # Reusable UI (shadcn primitives, layout, accessibility widgets)
-├── context/            # App-wide state: workspace mode, offline mode, overlays
-├── data/                # Mock data (jobs, mentors, employers, courses, assessments)
-├── i18n/                # Language context + translation files
-├── pages/               # Route-level pages (Jobs, Dashboard, Employer, Learning, etc.)
-└── App.tsx              # Route definitions and provider tree
+frontend/
+├── public/             # Static files served by Vite
+├── src/                # React application source
+│   ├── accessibility/  # Core a11y engine: TTS, speech recognition, focus manager
+│   ├── components/     # Reusable UI, layout, and accessibility widgets
+│   ├── context/        # App-wide state and providers
+│   ├── data/           # Mock data used by the prototype
+│   ├── i18n/           # Language context and translation files
+│   ├── pages/          # Route-level pages
+│   └── App.tsx         # Route definitions and provider tree
+└── ...                 # Frontend Vite, Tailwind, and TypeScript config
+backend/
+└── README.md           # Boundary for future API and server code
+e2e/                    # Playwright end-to-end tests
+scripts/                # Repository maintenance scripts
 ```
 
 ---

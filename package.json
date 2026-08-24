@@ -4,12 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "lint": "oxlint",
-    "preview": "vite preview",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "dev": "vite --config frontend/vite.config.ts",
+    "build": "tsc -b && vite build --config frontend/vite.config.ts",
+    "lint": "oxlint frontend",
+    "preview": "vite preview --config frontend/vite.config.ts",
+    "test": "vitest run --config frontend/vite.config.ts",
+    "test:watch": "vitest --config frontend/vite.config.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
